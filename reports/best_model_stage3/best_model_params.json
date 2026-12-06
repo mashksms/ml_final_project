@@ -1,0 +1,21 @@
+{
+  "learner": "s",
+  "algorithm": "catboost",
+  "params": {
+    "iterations": 300,
+    "depth": 4,
+    "learning_rate": 0.05,
+    "l2_leaf_reg": 3
+  },
+  "features": [
+    "age",
+    "gender",
+    "card_age_days",
+    "days_to_first_redeem",
+    "recency_days",
+    "purchase_count",
+    "total_spent",
+    "purchase_days_count"
+  ],
+  "model": "s_catboost_tuned_2"
+}
