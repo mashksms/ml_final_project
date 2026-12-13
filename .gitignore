@@ -1,0 +1,13 @@
+.venv/
+data/raw/
+clients_base.csv
+train_features.csv
+client_splits.csv
+split_42.csv
+.ipynb_checkpoints/
+__pycache__/
+catboost_info/
+.env*
+*.pem
+.DS_Store
+.build/
