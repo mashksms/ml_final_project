@@ -1,0 +1,7 @@
+group,model,top_shap,top_lime,top3_overlap,sign_agreement
+низкий,catboost,"card_age_days, total_spent, age","card_age_days, age, purchase_days_count",2,0.875
+низкий,baseline,"card_age_days, purchase_count, age","card_age_days, age, purchase_count",3,1.0
+средний,catboost,"card_age_days, purchase_count, purchase_days_count","card_age_days, purchase_count, age",2,1.0
+средний,baseline,"days_to_first_redeem, card_age_days, purchase_count","card_age_days, days_to_first_redeem, purchase_count",3,1.0
+высокий,catboost,"total_spent, age, card_age_days","total_spent, age, card_age_days",3,1.0
+высокий,baseline,"card_age_days, age, purchase_count","card_age_days, age, purchase_count",3,1.0

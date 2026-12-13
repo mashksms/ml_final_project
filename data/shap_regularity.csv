@@ -1,0 +1,15 @@
+feature,mean_abs_shap_pp,regularity
+age,0.6906355106730316,False
+total_spent,0.5552565820175834,False
+card_age_days,0.3728762301401484,False
+recency_days,0.251822339379038,False
+avg_interval,0.20519947563239463,True
+days_to_first_redeem,0.19065621216031034,False
+purchase_count,0.16599035237225976,False
+purchase_days_count,0.15748167629058982,False
+std_interval,0.11007527245486709,True
+median_interval,0.06484715734147857,True
+gender,0.05710660428669774,False
+history_span_days,0.05191787964421257,True
+cv_interval,0.026059532549433974,True
+has_regularity,0.020294684223260164,True
